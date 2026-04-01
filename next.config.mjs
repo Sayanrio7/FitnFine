@@ -1,6 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  reactStrictMode: true,
+  trailingSlash: true,
+
+  // ✅ IMPORTANT FOR OUT FOLDER
+  output: "export",
+
+  // ✅ REQUIRED if you use next/image
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
